@@ -1,5 +1,5 @@
 // ==============================
-// THE IMPOSSIBLE GAME — Standalone port
+// Jurassic Game — Standalone port
 // OLED: SSD1306 (I2C, SDA=D4, SCL=D5)
 // Buzzer: D8   LED: D7
 // Buttons: D0 = JUMP / START, D1 = DASH, D3 = DEMO
